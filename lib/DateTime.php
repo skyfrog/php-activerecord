@@ -84,7 +84,7 @@ class DateTime extends \DateTime implements \ActiveRecord\DateTimeInterface
      * @param string $format A format string accepted by get_format()
      * @return string formatted date and time string
      */
-    public function format(string $format=null): string
+    public function format(?string $format=null): string
     {
         return parent::format(self::get_format($format));
     }

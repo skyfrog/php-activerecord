@@ -18,7 +18,6 @@ class CacheModelTest extends DatabaseTest
 	{
 		$class = new ReflectionClass($className);
 		$method = $class->getMethod($methodName);
-		$method->setAccessible(true);
 		return $method;
 	}
 
