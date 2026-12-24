@@ -220,7 +220,8 @@ class Utils
 
 	public static function is_blank($var)
 	{
-		return 0 === strlen($var);
+		// null is blank, as strlen(null) used to say before PHP 8.1 deprecated passing null to it.
+		return null === $var || 0 === strlen($var);
 	}
 
 	private static $plural = array(
